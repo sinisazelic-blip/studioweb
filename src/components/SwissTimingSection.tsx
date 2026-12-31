@@ -186,28 +186,52 @@ export default function SwissTimingSection() {
 
         {/* FluxaTiming: Engineering Extensions & Multi-Sport Flexibility */}
         <div className="max-w-[1500px] mx-auto">
-          <div className="bg-[#001d3a]/85 border border-cyan-400/25 rounded-3xl p-6 sm:p-8 lg:p-10 shadow-2xl backdrop-blur-md flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 lg:gap-10">
-            <div className="space-y-3 max-w-3xl">
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-500/15 border border-cyan-400/30 text-cyan-200 text-[11px] font-mono font-bold uppercase tracking-wider">
-                <Sparkles className="w-3.5 h-3.5 text-cyan-300" />
-                <span>FluxaTiming • Nadogradnja iz Terenske Prakse</span>
+          <div className="bg-[#001d3a]/85 border border-cyan-400/25 rounded-3xl p-6 sm:p-8 lg:p-10 shadow-2xl backdrop-blur-md flex flex-col lg:flex-row items-center justify-between gap-8 lg:gap-12">
+            <div className="space-y-4 flex-1">
+              <div className="flex items-center gap-4">
+                <img
+                  src="/branding/fluxatiming-logo.png"
+                  alt="FluxaTiming Logo"
+                  className="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl object-contain shadow-lg border border-white/15 bg-slate-950/60 shrink-0"
+                />
+                <div className="space-y-1.5">
+                  <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-500/15 border border-cyan-400/30 text-cyan-200 text-[11px] font-mono font-bold uppercase tracking-wider">
+                    <Sparkles className="w-3.5 h-3.5 text-cyan-300" />
+                    <span>FluxaTiming • Nadogradnja iz Terenske Prakse</span>
+                  </div>
+                  <h3 className="text-lg sm:text-2xl font-bold text-white tracking-tight">
+                    Vlastiti dodaci za veću efikasnost uz puno poštovanje zvaničnih pravila
+                  </h3>
+                </div>
               </div>
-              <h3 className="text-lg sm:text-2xl font-bold text-white tracking-tight">
-                Vlastiti dodaci za veću efikasnost uz puno poštovanje zvaničnih pravila
-              </h3>
+
               <p className="text-xs sm:text-sm text-sky-100/90 leading-relaxed font-normal">
                 Iz dugogodišnjeg rada na priznatim <strong className="text-white font-semibold">SwissTiming/Omega</strong> i <strong className="text-white font-semibold">World Aquatics</strong> platformama razvili smo namjenske dodatke koji postojećem oficijalnom sistemu daju nove performanse i brži rad na samom borilištu — gdje su <strong className="text-amber-300 font-semibold">SOCCS</strong> i <strong className="text-amber-300 font-semibold">SwimVoice</strong> sljedeći korak u automatizaciji. Istovremeno, ovaj koncept donosi fleksibilan pristup i za druge sportove poput vaterpola, dvoranskih sportova i skijaške hronometrije.
               </p>
+
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1 text-xs text-sky-100">
+                <div className="flex items-center gap-2.5 bg-white/5 border border-white/10 rounded-2xl px-4 py-3">
+                  <ShieldCheck className="w-4 h-4 text-cyan-300 shrink-0" />
+                  <span>Zvanični WA / Omega standard ostaje netaknut</span>
+                </div>
+                <div className="flex items-center gap-2.5 bg-white/5 border border-white/10 rounded-2xl px-4 py-3">
+                  <Waves className="w-4 h-4 text-amber-300 shrink-0" />
+                  <span>Fleksibilni moduli za vaterpolo i ostale sportove</span>
+                </div>
+              </div>
             </div>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-3 w-full lg:w-auto shrink-0 text-xs text-sky-100">
-              <div className="flex items-center gap-2.5 bg-white/5 border border-white/10 rounded-2xl px-4 py-3">
-                <ShieldCheck className="w-4 h-4 text-cyan-300 shrink-0" />
-                <span>Zvanični WA / Omega standard ostaje netaknut</span>
-              </div>
-              <div className="flex items-center gap-2.5 bg-white/5 border border-white/10 rounded-2xl px-4 py-3">
-                <Waves className="w-4 h-4 text-amber-300 shrink-0" />
-                <span>Fleksibilni moduli za vaterpolo i ostale sportove</span>
+            <div className="w-full max-w-[320px] lg:w-[260px] xl:w-[300px] shrink-0">
+              <div className="relative rounded-2xl overflow-hidden border border-cyan-400/30 shadow-2xl bg-slate-950/80 aspect-square">
+                <video
+                  src="/branding/fluxatiming-video.mp4"
+                  poster="/branding/fluxatiming-logo.png"
+                  autoPlay
+                  muted
+                  loop
+                  playsInline
+                  className="w-full h-full object-cover"
+                />
               </div>
             </div>
           </div>
